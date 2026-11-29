@@ -30,6 +30,10 @@ const eventId = e => `ev-${e.date}-${e.stop}-${e.kind}`;
 const KINDS = { fix: "Fix", make: "Make", grow: "Grow", outdoors: "Outdoors", cleanup: "Cleanup" };
 
 const EVENTS = [
+  { stop: "hmb", kind: "grow", date: "2027-01-18", time: "9am–noon",
+    title: "MLK Day iceplant removal at Tunitas Creek Beach", venue: "Don Horsley Park at Tunitas Creek Beach, 20775 Cabrillo Hwy S",
+    note: "San Mateo County Parks volunteer workday pulling invasive iceplant; gloves and snacks provided, bring water. Free; register on Eventbrite. The beach is a 10-minute walk down a steep paved path; under-15s need an adult.",
+    url: "https://www.eventbrite.com/e/mlk-day-of-service-at-don-horsley-park-at-tunitas-creek-beach-tickets-2005488624462" },
   { stop: "mv", kind: "fix", date: "2027-03-01", time: "6–9pm",
     title: "Women's bike repair night", org: "svbe", venue: "Silicon Valley Bicycle Exchange, 2450 E Charleston Rd",
     note: "Monthly repair night for women, trans and femme folks of all skill levels, fixing donated bikes. Registration link not posted yet. The shop's own calendar has it at the new Mountain View shop, but its Eventbrite page may still show the old Palo Alto address.",
@@ -640,7 +644,7 @@ const EVENTS = [
     url: "https://www.environmentalvolunteers.org/event/holiday_program_dec-5th-2026/" },
   { stop: "hmb", kind: "outdoors", date: "2026-12-06", time: "9:30–11:30am",
     title: "Birding for beginners at Wavecrest", venue: "Wavecrest Open Space, Wavecrest Rd (map pin sent after registration)",
-    note: "POST and San Mateo County Bird Alliance. Easy 1–2 miles; loaner binoculars. No pets. Free; register on Eventbrite. Sold out as of Nov 25.",
+    note: "POST and San Mateo County Bird Alliance. Easy 1–2 miles; loaner binoculars. No pets. Free; register on Eventbrite. Almost full as of Nov 29.",
     url: "https://www.eventbrite.com/e/birding-for-beginners-at-wavecrest-tickets-2000207941798" },
   { stop: "epa", kind: "make", date: "2026-12-06", time: "10am–noon",
     title: "Gifts from the kitchen", venue: "East Palo Alto Community Garden, 230 Demeter St",
@@ -788,7 +792,7 @@ const EVENTS = [
     url: "https://www.openspace.org/events/guided-activities/scenic-aerobic-hike-47" },
   { stop: "woodside", kind: "grow", date: "2026-12-03", time: "9:30am–1:30pm",
     title: "French broom removal", venue: "Teague Hill Preserve, Gate TH01 on Summit Springs Rd",
-    note: "Midpen volunteer project: staff teach you to pull invasive broom, good for first-timers. Ages 14+; sign up with a Midpen volunteer account. 6 spots left as of Nov 22.",
+    note: "Midpen volunteer project: staff teach you to pull invasive broom, good for first-timers. Ages 14+; sign up with a Midpen volunteer account. 4 spots left as of Nov 29.",
     url: "https://www.openspace.org/events/volunteer-projects/habitat-restoration-french-broom-removal-162" },
   { stop: "woodside", kind: "grow", date: "2026-12-10", time: "9:30am–1:30pm",
     title: "French broom removal", venue: "La Honda Creek Preserve, Gate LH07 on Hwy 84",
@@ -1095,7 +1099,7 @@ const EVENTS = [
     url: "https://events.stanford.edu/event/copy-of-volunteering-at-the-stanford-educational-farm" },
   { stop: "pa", kind: "grow", date: "2026-12-17", time: "9:30am–1:30pm",
     title: "French broom removal at Monte Bello", venue: "Saratoga Gap Preserve, Gate SG07 on Skyline Blvd (not the Monte Bello lot)",
-    note: "Midpen volunteer project on the Lower Canyon Trail, moderate. Register ahead with a Midpen volunteer account; minors with an adult and a signed waiver. 2 spots left as of Nov 28.",
+    note: "Midpen volunteer project on the Lower Canyon Trail, moderate. Register ahead with a Midpen volunteer account; minors with an adult and a signed waiver. Full as of Nov 29; join the waitlist with a Midpen volunteer account.",
     url: "https://www.openspace.org/events/volunteer-projects/habitat-restoration-french-broom-removal-165" },
   { stop: "sancarlos", kind: "fix", date: "2027-02-26", time: "1–3pm",
     title: "Monthly mending", venue: "San Carlos Library, Meeting Room A, 610 Elm St",
