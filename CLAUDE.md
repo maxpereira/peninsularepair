@@ -161,6 +161,7 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **South San Francisco library calendar:** https://www.ssfca.gov/Departments/Library/Library-Calendar (curl gets 403; Playwright works; yarn meetups, junk journals, Mending Hour).
 - **Silicon Valley Bicycle Exchange calendar feed:** the public Google Calendar behind bikex.org/volunteer/calendar (`9sf80omrkjur88lurfqtdhsmgs@group.calendar.google.com`) lists repair nights months ahead.
 - **CityTrees** (Redwood City street and school tree plantings): https://citytrees.org/planting-pruning-events/ (a POINT widget; event pages on dash.pointapp.org open in Playwright; the site is only given after signup).
+- **Golden Gate National Parks Conservancy:** https://www.parksconservancy.org/events (Mori Point and Milagra Ridge workdays in Pacifica, Rancho Corral de Tierra near Montara; often around MLK Day; filter by park).
 - **Library sewing hours:** San Mateo County Libraries (https://smcl.bibliocommons.com/v2/events?q=sew, filter by location), San Mateo Public Library (https://sanmateopublic.libcal.com/, search "sewing"), Redwood City Library makerspace (https://www.redwoodcity.org/departments/library/makerspace, blocks automated fetches), South San Francisco (https://www.ssfca.gov/Departments/Library/Services/Adults-Seniors). The county's overview is at https://www.smcsustainability.org/climate-change/sustainability-academy/fixit-clinic/ but it lags behind the libraries.
 
 ## Placeholders and open items
