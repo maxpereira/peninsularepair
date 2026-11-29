@@ -30,6 +30,10 @@ const eventId = e => `ev-${e.date}-${e.stop}-${e.kind}`;
 const KINDS = { fix: "Fix", make: "Make", grow: "Grow", outdoors: "Outdoors", cleanup: "Cleanup" };
 
 const EVENTS = [
+  { stop: "burl", kind: "make", date: "2027-01-07", time: "4–5pm",
+    title: "Teens Create: New Year's custom journals", venue: "Burlingame Main Library, Lane Community Room, 480 Primrose Rd",
+    note: "Teen craft afternoon: make your own journal and pick up ideas for a year-long journaling habit. Free; registration required.",
+    url: "https://burlingame.libcal.com/event/18093227" },
   { stop: "rwc", kind: "grow", date: "2026-12-12", time: "9am–noon",
     title: "CityTrees street tree planting", venue: "Street or school site in Redwood City; the location is shown after signup",
     note: "Free volunteer morning planting 15-gallon street and school trees; training on the day. Ages 14 and up; bring water and closed-toe shoes. Sign up on CityTrees' POINT page (8 of 20 spots left on Nov 29).",
@@ -1522,7 +1526,7 @@ const SEWING = [
   { town: "Burlingame", line: "bay", stop: "burl", title: "Drop-in Sewing Lab",
     venue: "Burlingame Main Library, Tech Lab, 480 Primrose Rd",
     slots: [["mon", "11am–1pm"], ["tue", "2–4pm"]],
-    url: "https://burlingame.libcal.com/event/16466179" },
+    url: "https://burlingame.libcal.com/event/16466180" },
   { town: "Half Moon Bay", line: "coast", stop: "hmb", title: "Open Sewing",
     venue: "Half Moon Bay Library, 620 Correas St",
     slots: [["tue", "10am–2pm"], ["thu", "10am–1pm"], ["sat", "10am–3pm"]],
