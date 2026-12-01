@@ -1419,7 +1419,7 @@ const EVENTS = [
     url: "https://scvbirdalliance.org/event-calendar/6689fa9jnh3snzhgelagytxz5gtwff" },
   { stop: "rwc", kind: "grow", date: "2026-12-12", time: "1–4pm",
     title: "Holiday decorations from California evergreens", venue: "Redwood City Public Library (branch not given on the event page)",
-    note: "UC Master Gardeners explain California's pines, firs, spruces and cedars, then each person makes a yule-log table decoration from evergreens, cones and berries. Ages 18+; free, registration required (4 of 15 seats left on Nov 25). Confirm the branch when you register.",
+    note: "UC Master Gardeners explain California's pines, firs, spruces and cedars, then each person makes a yule-log table decoration from evergreens, cones and berries. Ages 18+; free, registration required; full as of Dec 1, join the waitlist on the event page. Confirm the branch when you register.",
     url: "https://redwoodcity.libcal.com/event/18041976" },
   { stop: "pa", kind: "fix", date: "2026-12-03", time: "6–7pm",
     title: "Winter biking class", venue: "Mitchell Park Library, Midtown Room, 3700 Middlefield Rd",
