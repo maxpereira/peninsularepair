@@ -30,6 +30,14 @@ const eventId = e => `ev-${e.date}-${e.stop}-${e.kind}`;
 const KINDS = { fix: "Fix", make: "Make", grow: "Grow", outdoors: "Outdoors", cleanup: "Cleanup" };
 
 const EVENTS = [
+  { stop: "brisbane", kind: "outdoors", date: "2026-12-19", time: "10am–2pm",
+    title: "Summit Loop guided hike", venue: "San Bruno Mountain Park, main lot past the ranger station, 555 Guadalupe Canyon Pkwy",
+    note: "San Bruno Mountain Watch. A guided 4-mile climb to the summit with a California Naturalist. RSVP required; bring water, a snack and layers.",
+    url: "https://mountainwatch.org/upcomingevents/summit-loop-hike/2026/12/19" },
+  { stop: "rwc", kind: "grow", date: "2027-03-20", time: "9am–noon",
+    title: "CityTrees street tree planting", venue: "Street or school site in Redwood City; the location is shown after signup",
+    note: "Free volunteer morning planting street and school trees; training on the day. Ages 14 and up. Registration opens later on CityTrees' events page.",
+    url: "https://citytrees.org/planting-pruning-events/" },
   { stop: "fostercity", kind: "grow", date: "2027-01-24", time: "10am–noon",
     title: "Community seed & plant swap", venue: "Foster City Library, Programming Area, 1000 E Hillsdale Blvd",
     note: "Bring cuttings, a houseplant or seed packets to trade, or bundle library seeds in DIY origami packets. No registration.",
@@ -68,7 +76,7 @@ const EVENTS = [
     url: "https://burlingame.libcal.com/event/18093227" },
   { stop: "rwc", kind: "grow", date: "2026-12-12", time: "9am–noon",
     title: "CityTrees street tree planting", venue: "Street or school site in Redwood City; the location is shown after signup",
-    note: "Free volunteer morning planting 15-gallon street and school trees; training on the day. Ages 14 and up; bring water and closed-toe shoes. Sign up on CityTrees' POINT page (8 of 20 spots left on Nov 30).",
+    note: "Free volunteer morning planting 15-gallon street and school trees; training on the day. Ages 14 and up; bring water and closed-toe shoes. Sign up on CityTrees' POINT page (5 of 20 spots left on Dec 1).",
     url: "https://dash.pointapp.org/events/854499" },
   { stop: "rwc", kind: "grow", date: "2027-01-23", time: "9am–noon",
     title: "CityTrees street tree planting", venue: "Street or school site in Redwood City; the location is shown after signup",
