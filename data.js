@@ -764,7 +764,7 @@ const EVENTS = [
     url: "https://www.openspace.org/events/volunteer-projects/habitat-restoration-french-broom-removal-162" },
   { stop: "woodside", kind: "grow", date: "2026-12-10", time: "9:30am–1:30pm",
     title: "French broom removal", venue: "La Honda Creek Preserve, Gate LH07 on Hwy 84",
-    note: "Midpen volunteer project pulling invasive broom. Ages 14+. Full as of Dec 4; join the waitlist with a Midpen volunteer account.",
+    note: "Midpen volunteer project pulling invasive broom. Ages 14+. Two spots open as of Dec 9; sign up with a Midpen volunteer account.",
     url: "https://volunteer.openspace.org/need/detail/?need_id=1338024" },
   { stop: "pa", kind: "outdoors", date: "2026-12-23", end: "2026-12-25", time: "Check tide tables",
     title: "King tides at the Baylands", venue: "Palo Alto Baylands Boardwalk, 2775 Embarcadero Rd",
@@ -887,7 +887,7 @@ const EVENTS = [
     url: "https://www.eventbrite.com/e/volunteer-broom-pull-event-saturday-after-thanksgiving-registration-2004033179186" },
   { stop: "sanmateo", kind: "outdoors", date: "2026-12-12", time: "9–11am",
     title: "Who's That Bird? hike at Coyote Point", venue: "Coyote Point Recreation Area, Eucalyptus Group Picnic Area lot, 1701 Coyote Point Dr",
-    note: "San Mateo County Parks. Free 2-mile walk looking for winter migrants; a ticket is required. Heavy rain cancels. Sold out as of Nov 30; join the waitlist on Eventbrite.",
+    note: "San Mateo County Parks. Free 2-mile walk looking for winter migrants; a ticket is required (spots open again as of Dec 9). Heavy rain cancels.",
     url: "https://www.eventbrite.com/e/whos-that-bird-birdwatching-hike-coyote-point-marina-and-shoreline-tickets-1998930105756" },
   { stop: "pa", kind: "grow", date: "2026-12-12", time: "1:30–4pm",
     title: "Tree care workshop", venue: "Greenmeadow Pool and Community Center, 303 Parkside Dr",
@@ -1313,6 +1313,10 @@ const EVENTS = [
     title: "Winter Wonderland craft stations", venue: "Mountain View Public Library, 1st floor Program Room, 585 Franklin St",
     note: "Winter-themed craft stations where adults and kids make crafts together to take home. All supplies provided; free.",
     url: "https://mountainview.libcal.com/event/17379924" },
+  { stop: "pv", kind: "outdoors", date: "2027-01-08", time: "9:30am–12:30pm",
+    title: "Spores & seeds hike", venue: "Windy Hill Preserve, roadside parking at Willowbrook Dr and Alpine Rd",
+    note: "Midpen docent hike, about 3 miles at a leisurely pace on the Spring Ridge and Betsy Crowder trails, looking for seeds and fungi.",
+    url: "https://www.openspace.org/events/guided-activities/super-spores-seeds-mid-winter-edition" },
 ];
 
 /* ---------------- Regular service ----------------
