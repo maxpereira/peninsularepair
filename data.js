@@ -1329,6 +1329,10 @@ const EVENTS = [
     title: "Paint a 3D print", venue: "Half Moon Bay Library, 620 Correas St",
     note: "Paint a pre-printed design and watch next week's design print live while staff explain how 3D printing works. Supplies provided while they last. Also Dec 21 and 28.",
     url: "https://smcl.bibliocommons.com/v2/events/6b0de677c3c08a003368887b" },
+  { stop: "ssf", kind: "grow", date: "2027-01-08", time: "7:30–9:30am",
+    title: "Sign Hill Stewards habitat restoration", venue: "Sign Hill parking lot, 964 Ridgeview Ct",
+    note: "City of South San Francisco. An early Friday session: plant natives and pull invasives for the mission blue butterfly. Free; register on Eventbrite. Bring gloves, water, long pants and sleeves.",
+    url: "https://www.eventbrite.com/e/sign-hill-stewards-habitat-restoration-tickets-2005085557879" },
 ];
 
 /* ---------------- Regular service ----------------
