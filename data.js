@@ -276,7 +276,7 @@ const EVENTS = [
     url: "https://smcl.bibliocommons.com/v2/events/6aea21b2377296003a50b78d" },
   { stop: "brisbane", kind: "make", date: "2026-12-12", time: "2–3pm",
     title: "Festive printmaking", venue: "Brisbane Library, 163 Visitacion Ave",
-    note: "Make stamps for cards and wrapping paper from cardboard and cork, with instructors from SCRAP SF. Adults; 20 spots, registration required. Online registration is open (12 of 14 online spots taken on Dec 8); 6 more spots by in-person sign-up at the library.",
+    note: "Make stamps for cards and wrapping paper from cardboard and cork, with instructors from SCRAP SF. Adults; 20 spots, registration required. Full as of Dec 9; registration closed, waitlist open.",
     url: "https://smcl.bibliocommons.com/v2/events/6b00070bd164f314d93ced97" },
   { stop: "pa", kind: "grow", date: "2026-12-05", time: "9am–noon",
     title: "Oak planting at Esther Clark Park", venue: "Esther Clark Park, Old Adobe Rd",
@@ -1317,6 +1317,18 @@ const EVENTS = [
     title: "Spores & seeds hike", venue: "Windy Hill Preserve, roadside parking at Willowbrook Dr and Alpine Rd",
     note: "Midpen docent hike, about 3 miles at a leisurely pace on the Spring Ridge and Betsy Crowder trails, looking for seeds and fungi.",
     url: "https://www.openspace.org/events/guided-activities/super-spores-seeds-mid-winter-edition" },
+  { stop: "fostercity", kind: "make", date: "2027-01-08", time: "10am–1pm",
+    title: "Community yarn exchange", venue: "Foster City Library, 1000 E Hillsdale Blvd",
+    note: "Bring leftover yarn or browse donated yarn and supplies for your next knitting or crochet project. Adults; free drop-in. The adult knitting circle meets 11am–1pm the same day.",
+    url: "https://smcl.bibliocommons.com/v2/events/6b1309bc821b6e002c0ff404" },
+  { stop: "hmb", kind: "make", date: "2026-12-15", time: "3–5pm",
+    title: "Engineering Hub", venue: "Half Moon Bay Library, 620 Correas St",
+    note: "Open-ended building with the makerspace laser cutter, 3D printer and vinyl cutter; repair tools, including a soldering iron and an iFixit kit, are out for practicing repairs. All ages; free drop-in. Also Dec 22 and 29, same time.",
+    url: "https://smcl.bibliocommons.com/v2/events/6a4c117848c98c3600a4dd24" },
+  { stop: "hmb", kind: "make", date: "2026-12-14", time: "2–4pm",
+    title: "Paint a 3D print", venue: "Half Moon Bay Library, 620 Correas St",
+    note: "Paint a pre-printed design and watch next week's design print live while staff explain how 3D printing works. Supplies provided while they last. Also Dec 21 and 28.",
+    url: "https://smcl.bibliocommons.com/v2/events/6b0de677c3c08a003368887b" },
 ];
 
 /* ---------------- Regular service ----------------
