@@ -116,7 +116,7 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **Burlingame Public Library programs:** https://burlingame.libcal.com/ (repair cafés, mending, swaps)
 - **Bay Area repair directory:** https://www.cultureofrepair.org/community-repair-events/ (it's often stale, so use it to find organizers, not dates)
 - **RethinkWaste events:** https://rethinkwaste.org/events/ (Cloudflare blocks WebFetch, curl and the browser; its iCal feed https://rethinkwaste.org/?post_type=tribe_events&ical=1 loads)
-- **Silicon Valley Bicycle Exchange:** https://bikex.org/ (community bike shop moving from Palo Alto to 2450 E Charleston Rd, Mountain View, in Nov 2026; its Eventbrite page may still show the old address, so confirm the venue before listing repair nights)
+- **Silicon Valley Bicycle Exchange:** https://bikex.org/ (community bike shop moving from Palo Alto to 2450 Charleston Rd, Mountain View, in Nov 2026; its Eventbrite page may still show the old address, so confirm the venue before listing repair nights)
 - **San Bruno Mountain Watch:** https://mountainwatch.org/upcomingevents (Brisbane and South San Francisco workdays, guided hikes and Colma Creek walks)
 - **Grassroots Ecology:** https://www.grassrootsecology.org/event-calendar (restoration workdays in Palo Alto and Mountain View; Los Altos Hills ones are off the map).
 - **Save The Bay:** https://savesfbay.org/ (Palo Alto Baylands nursery and plantings, Mountain View A2W Pond).
@@ -169,6 +169,12 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **OneShoreline** (https://www.oneshoreline.org/): occasional Colma Creek cleanups in South San Francisco (Mar, May, Sep in 2026).
 - **Eventbrite shortcuts:** organizer feed `https://www.eventbrite.com/api/organizer-profile/organizers/{id}/events/?page=1&pageSize=100` (POST 16833999867, SMC Bird Alliance 33708637219, Midpen 12769299752); series dates with sold-out status `https://www.eventbrite.com/api/v3/series/{seriesId}/events/?time_filter=current_future&expand=ticket_availability,venue&page_size=50` (SVBE youth 1990448633444, women's 1095367376309, co-ed 1109532484529); each event page's HTML has `"salesStatus":"sold_out"` when full.
 - **More fast feeds:** Grassroots Ecology `https://www.grassrootsecology.org/event-calendar?format=json`; SCV Bird Alliance `https://scvbirdalliance.org/event-calendar?format=json&month=december-2026`; Surfrider SMC Google Calendar iCal `c_462f51fcfdd4ad36227b28ed7b3d7cd4062fe41ddf9b8c5d7ff8a433a34c6164@group.calendar.google.com`; the LibCal day-list endpoint also works for Burlingame, Mountain View and Redwood City (`c=20088`).
+- **City of Half Moon Bay beach cleanups calendar:** https://www.halfmoonbay.gov/Calendar.aspx?view=list&year=YYYY&month=M&CID=43 (permitted Sea Hugger and Pacific Beach Coalition cleanups, often posted before the organizers' own pages).
+- **Elkus Ranch volunteer days (UC ANR, Half Moon Bay):** https://ucanr.edu/node/170149 and nearby event pages (monthly Saturdays 9am–noon, 1500 Purisima Creek Rd; registration required).
+- **Stanford farm sessions** are easiest to read from the Eventbrite series API (series 161967002665); the events.stanford.edu farm search no longer returns them.
+- **Daly City library iCal feed:** https://www.dalycity.org/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar (faster than the calendar page).
+- **Menlo Park Library events list:** https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Events (easier than the citywide grid, which hides overflow items; Playwright).
+- **BiblioCommons tip:** search results come back in a different order on each page, so query one day at a time (`startDate=endDate=YYYY-MM-DD`) to catch everything.
 - **Not stops yet (ask the owner before adding):** Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
 ## Placeholders and open items
