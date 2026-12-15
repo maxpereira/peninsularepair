@@ -109,7 +109,7 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **Repair Café of the Peninsula:** https://repaircafepeninsula.org/ (read the live homepage; the next event is shown at the top). Monthly, San Carlos, Callis & Elaine Community Center, 1336A Arroyo Ave.
 - **San Mateo County Fixit Clinics:** https://www.smcsustainability.org/events/categories/fixit-clinics/ and the full calendar at https://www.smcsustainability.org/events/
 - **Repair Café Silicon Valley:** https://repaircafesv.org/2026/ (only list its Palo Alto and Mountain View dates). Change the year in the URL each year.
-- **Pacific Beach Coalition** (Pacifica and Half Moon Bay cleanups): https://www.pacificbeachcoalition.org/calendar-2026/. Half Moon Bay cleanups are usually the last Saturday of the month, 9–11am.
+- **Pacific Beach Coalition** (Pacifica and Half Moon Bay cleanups): https://www.pacificbeachcoalition.org/calendar-2026/ (its embedded Google Calendar now asks for a sign-in and there is no calendar-2027 page; each cleanup's own page lists its 2027 dates). Half Moon Bay cleanups are usually the last Saturday of the month, 9–11am.
 - **Midpen open space guided activities:** https://www.openspace.org/events
 - **Palo Alto Online / The Almanac "home & garden events" roundups:** published every few weeks, good for discovery. Link to the original organizer when you can.
 - **UC Master Gardeners (Santa Clara County):** https://ucanr.edu/site/uc-master-gardeners-santa-clara-county. Many sessions are in San Jose (out of scope), so check the venue.
