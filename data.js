@@ -30,6 +30,14 @@ const eventId = e => `ev-${e.date}-${e.stop}-${e.kind}`;
 const KINDS = { fix: "Fix", make: "Make", grow: "Grow", outdoors: "Outdoors", cleanup: "Cleanup" };
 
 const EVENTS = [
+  { stop: "epa", kind: "grow", date: "2027-01-07", time: "10am–noon",
+    title: "Young tree care workshop", venue: "Joel Davis Park, 1960 Tate St",
+    note: "Canopy volunteers care for the park's young trees: watering, mulching, pruning and restaking. No experience needed; free, sign up through Canopy.",
+    url: "https://canopy.org/events/" },
+  { stop: "mv", kind: "grow", date: "2027-01-08", time: "2:30–4:30pm",
+    title: "Weekday tree planting", venue: "Site in Palo Alto or Mountain View; the meeting address is emailed after signup",
+    note: "Canopy volunteer planting for people who can't make weekends. Sign up first; the site may not be confirmed until close to the day.",
+    url: "https://canopy.org/events/" },
   { stop: "pv", kind: "grow", date: "2027-01-14", time: "9:30am–1:30pm",
     title: "French broom removal at Windy Hill", venue: "Windy Hill Preserve, Hawthorns area, gate WH10 on Los Trancos Rd",
     note: "Midpen volunteer project, moderate, with training on plant ID and removal; good for first-timers. Free; register ahead with a Midpen volunteer account (ages 14+, minors with a parent; 12 spots left as of Dec 15). Gloves and tools provided; bring lunch and 2 liters of water.",
