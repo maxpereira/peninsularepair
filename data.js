@@ -30,6 +30,10 @@ const eventId = e => `ev-${e.date}-${e.stop}-${e.kind}`;
 const KINDS = { fix: "Fix", make: "Make", grow: "Grow", outdoors: "Outdoors", cleanup: "Cleanup" };
 
 const EVENTS = [
+  { stop: "pv", kind: "grow", date: "2027-01-14", time: "9:30am–1:30pm",
+    title: "French broom removal at Windy Hill", venue: "Windy Hill Preserve, Hawthorns area, gate WH10 on Los Trancos Rd",
+    note: "Midpen volunteer project, moderate, with training on plant ID and removal; good for first-timers. Free; register ahead with a Midpen volunteer account (ages 14+, minors with a parent; 12 spots left as of Dec 15). Gloves and tools provided; bring lunch and 2 liters of water.",
+    url: "https://volunteer.openspace.org/need/detail/?need_id=1350919" },
   { stop: "epa", kind: "grow", date: "2027-01-13", time: "9am–12:30pm",
     title: "Compost hub volunteer morning", venue: "East Palo Alto Community Garden, 230 Demeter St",
     note: "Fresh Approach. Collect food scraps, sift compost and hand out buckets. Registration and waiver required; under 16 with an adult.",
@@ -196,7 +200,7 @@ const EVENTS = [
     url: "https://www.eventbrite.com/e/san-bruno-mountain-tickets-2006074507855" },
   { stop: "hmb", kind: "grow", date: "2027-01-07", time: "9:30am–1:30pm",
     title: "French broom removal at Purisima Creek", venue: "Purisima Creek Redwoods Preserve, North Ridge parking area on Skyline Blvd",
-    note: "Midpen volunteer project. Free; register ahead with a Midpen volunteer account (ages 14+; 4 spots left as of Dec 10). Gloves and tools provided; bring lunch and 2 liters of water.",
+    note: "Midpen volunteer project. Free; register ahead with a Midpen volunteer account (ages 14+; 2 spots left as of Dec 15). Gloves and tools provided; bring lunch and 2 liters of water.",
     url: "https://volunteer.openspace.org/need/detail/?need_id=1350861" },
   { stop: "hmb", kind: "grow", date: "2026-12-05", time: "9am–noon",
     title: "Dune habitat restoration at Half Moon Bay State Beach", venue: "Half Moon Bay State Beach; the exact meeting spot is emailed after signup",
@@ -800,7 +804,7 @@ const EVENTS = [
     url: "https://www.openspace.org/events/guided-activities/seasonal-shift-1" },
   { stop: "hmb", kind: "outdoors", date: "2026-12-18", time: "10am–noon",
     title: "Coastal walk on the Cowell-Purisima Trail", venue: "Cowell Ranch beach access parking, Hwy 1",
-    note: "Peninsula Open Space Trust guided walk. Free. Sold out as of Dec 7; join the waitlist on Eventbrite.",
+    note: "Peninsula Open Space Trust guided walk. Free; register on Eventbrite (spots open again as of Dec 15).",
     url: "https://www.eventbrite.com/e/coastal-walk-at-cowell-purisima-trail-tickets-2001267792841" },
   { stop: "rwc", kind: "grow", date: "2026-12-19", time: "9am–noon",
     title: "Bair Island volunteer workday", venue: "Bair Island public parking, 654 Sea Anchor Dr",
@@ -1280,7 +1284,7 @@ const EVENTS = [
     url: "https://www.grassrootsecology.org/event-calendar/2026/12/20/volunteer-outdoors-foothills-nature-preserve-pm" },
   { stop: "rwc", kind: "grow", date: "2026-12-20", time: "10am–1pm",
     title: "Solstice planting at Stulsaft Park", venue: "Stulsaft Park lower entrance, Recreation Way, by the native plant mural",
-    note: "Grassroots Ecology. No parking on Recreation Way, so park near Goodwin Ave and Mitchell Way. Gloves, tools and snacks provided. Register on Eventbrite; 12 and under with an adult.",
+    note: "Grassroots Ecology. No parking on Recreation Way, so park near Goodwin Ave and Mitchell Way. Gloves, tools and snacks provided. 12 and under with an adult. Full on Eventbrite as of Dec 15; check for openings.",
     url: "https://www.grassrootsecology.org/event-calendar/2026/12/20/volunteer-stulsaft-park-winter-solstice" },
   { stop: "pa", kind: "grow", date: "2026-12-20", time: "11am–noon",
     title: "Free tour of Gamble Garden", venue: "Gamble Garden, 1431 Waverley St, front steps of the house",
