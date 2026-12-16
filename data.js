@@ -1434,6 +1434,10 @@ const EVENTS = [
     title: "San Carlos Stitchers", venue: "San Carlos Library, 610 Elm St",
     note: "Informal weekly drop-in for adults: bring your own knitting, crochet or hand-sewing project. Skills aren't taught. Free, no registration.",
     url: "https://smcl.bibliocommons.com/v2/events/6b21c5537e8dd0230b8ff460" },
+  { stop: "mv", kind: "grow", date: "2027-01-15", time: "2:30–4:30pm",
+    title: "Weekday tree planting", venue: "Site in Palo Alto or Mountain View; the meeting address is emailed after signup",
+    note: "Canopy volunteer planting for people who can't make weekends. Sign up first; the site may not be confirmed until close to the day.",
+    url: "https://canopy.org/events/" },
 ];
 
 /* ---------------- Regular service ----------------
