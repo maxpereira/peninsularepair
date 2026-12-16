@@ -1418,6 +1418,22 @@ const EVENTS = [
     title: "A slow walk through Wavecrest", venue: "Wavecrest Open Space (meeting spot emailed before the walk)",
     note: "Free, slow-paced 2-mile out-and-back walk on the Coastal Trail with POST. RSVP required; space is limited. Bring a notebook if you like to sketch or write.",
     url: "https://www.eventbrite.com/e/a-slow-walk-through-wavecrest-tickets-2004913573469" },
+  { stop: "sancarlos", kind: "make", date: "2027-01-05", time: "6–8pm",
+    title: "San Carlos Stitchers", venue: "San Carlos Library, 610 Elm St",
+    note: "Informal weekly drop-in for adults: bring your own knitting, crochet or hand-sewing project. Skills aren't taught. Free, no registration.",
+    url: "https://smcl.bibliocommons.com/v2/events/6b21c5537e8dd0230b8ff45f" },
+  { stop: "burl", kind: "make", date: "2027-01-09", time: "10am–noon",
+    title: "Year of Swaps: craft supplies", venue: "Burlingame Main Library, Main Level, 480 Primrose Rd",
+    note: "First swap in the library's Year of Swaps: bring craft supplies you no longer need and take something new. Teachers are welcome to stock up for art programs. Free.",
+    url: "https://burlingame.libcal.com/event/18263420" },
+  { stop: "sanmateo", kind: "make", date: "2027-01-09", time: "11am–1pm",
+    title: "Puzzle swap", venue: "San Mateo Main Library, Oak Room, 55 W 3rd Ave",
+    note: "Trade your gently used jigsaw puzzles for ones that are new to you. Free drop-in.",
+    url: "https://sanmateopublic.libcal.com/event/18267840" },
+  { stop: "sancarlos", kind: "make", date: "2027-01-12", time: "6–8pm",
+    title: "San Carlos Stitchers", venue: "San Carlos Library, 610 Elm St",
+    note: "Informal weekly drop-in for adults: bring your own knitting, crochet or hand-sewing project. Skills aren't taught. Free, no registration.",
+    url: "https://smcl.bibliocommons.com/v2/events/6b21c5537e8dd0230b8ff460" },
 ];
 
 /* ---------------- Regular service ----------------
