@@ -176,6 +176,11 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **Daly City library iCal feed:** https://www.dalycity.org/common/modules/iCalendar/iCalendar.aspx?catID=22&feed=calendar (faster than the calendar page).
 - **Menlo Park Library events list:** https://www.menlopark.gov/Government/Departments/Library-and-Community-Services/Events (easier than the citywide grid, which hides overflow items; Playwright).
 - **BiblioCommons tip:** search results come back in a different order on each page, so query one day at a time (`startDate=endDate=YYYY-MM-DD`) to catch everything.
+- **Grassroots Ecology Eventbrite organizer feed:** `https://www.eventbrite.com/api/organizer-profile/organizers/13204994414/events/?page=1&pageSize=100` lists Palo Alto, Menlo Park, Portola Valley, Redwood City and Mountain View Shoreline workdays that its `?format=json` calendar misses. Many go on sale only a couple of weeks ahead.
+- **Friends of San Pedro Valley Park habitat restoration (3rd Saturdays):** Eventbrite series `https://www.eventbrite.com/api/v3/series/1254722220939/events/?time_filter=current_future` (not in their tribe API).
+- **City of San Mateo Team Up to Clean Up:** https://cityofsanmateo.galaxydigital.com/need/detail/?need_id=1348852 (monthly Saturday 9–11am litter pickups, spot emailed before; curl works, WebFetch gets 403).
+- **MLK Day of Service discovery:** Oshman Family JCC Mitzvah Day (https://www.paloaltojcc.org/mitzvah-day) and Youth Community Service (https://www.youthcommunityservice.org/mlk2027) list Palo Alto and East Palo Alto projects; confirm on each partner's signup.
+- **CityTrees POINT API** (when the widget fails): `https://pointapp-8f268.appspot.com/api/v1/shared/frames/events?token=8e65746b-e0c8-4dc6-86f7-63789a560fb6&page=1&size=50`.
 - **Not stops yet (ask the owner before adding):** Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
 ## Placeholders and open items
