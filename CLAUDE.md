@@ -181,7 +181,8 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **City of San Mateo Team Up to Clean Up:** https://cityofsanmateo.galaxydigital.com/need/detail/?need_id=1348852 (monthly Saturday 9–11am litter pickups, spot emailed before; curl works, WebFetch gets 403).
 - **MLK Day of Service discovery:** Oshman Family JCC Mitzvah Day (https://www.paloaltojcc.org/mitzvah-day) and Youth Community Service (https://www.youthcommunityservice.org/mlk2027) list Palo Alto and East Palo Alto projects; confirm on each partner's signup.
 - **CityTrees POINT API** (when the widget fails): `https://pointapp-8f268.appspot.com/api/v1/shared/frames/events?token=8e65746b-e0c8-4dc6-86f7-63789a560fb6&page=1&size=50`.
-- **Not stops yet (ask the owner before adding):** Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
+- **SMCL seat status:** in the BiblioCommons API, `isFull` and `registrationWindow` sit on the event entity itself, not in its `definition`.
+- **Not stops yet (ask the owner before adding):** Colma (SMC Bird Alliance walks at Cypress Lawn, 1370 El Camino Real); Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
 ## Placeholders and open items
 
