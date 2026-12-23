@@ -182,6 +182,8 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **MLK Day of Service discovery:** Oshman Family JCC Mitzvah Day (https://www.paloaltojcc.org/mitzvah-day) and Youth Community Service (https://www.youthcommunityservice.org/mlk2027) list Palo Alto and East Palo Alto projects; confirm on each partner's signup.
 - **CityTrees POINT API** (when the widget fails): `https://pointapp-8f268.appspot.com/api/v1/shared/frames/events?token=8e65746b-e0c8-4dc6-86f7-63789a560fb6&page=1&size=50`.
 - **SMCL seat status:** in the BiblioCommons API, `isFull` and `registrationWindow` sit on the event entity itself, not in its `definition`.
+- **Paging the Menlo Park and South San Francisco calendars** (Granicus, Playwright): on Menlo Park click the numbered page links one at a time; on ssfca.gov set the page `<select>` and click "Go". Clicking "Next" stalls after page 2 on both.
+- **BiblioCommons result ids** are in `events.results` and the full records in `entities.events`.
 - **Not stops yet (ask the owner before adding):** Colma (SMC Bird Alliance walks at Cypress Lawn, 1370 El Camino Real); Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
 ## Placeholders and open items
