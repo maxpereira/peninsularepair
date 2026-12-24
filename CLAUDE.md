@@ -183,6 +183,9 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **CityTrees POINT API** (when the widget fails): `https://pointapp-8f268.appspot.com/api/v1/shared/frames/events?token=8e65746b-e0c8-4dc6-86f7-63789a560fb6&page=1&size=50`.
 - **SMCL seat status:** in the BiblioCommons API, `isFull` and `registrationWindow` sit on the event entity itself, not in its `definition`.
 - **Paging the Menlo Park and South San Francisco calendars** (Granicus, Playwright): on Menlo Park click the numbered page links one at a time; on ssfca.gov set the page `<select>` and click "Go". Clicking "Next" stalls after page 2 on both.
+- **Finding newly posted BiblioCommons events:** the first 8 hex digits of an event id are its creation time (Unix seconds), so sort by id to see what was added since the last refresh. A day with no events (holiday closures) returns no `entities`.
+- **Surfrider SMC signups:** the list is a Golden widget, https://widget.goldenvolunteer.com/#list/t_osswap7xNgAWlT4Wds10offmQ-0h&showAllTimeslots=true (Playwright), with a `volunteer.surfrider.org/timeslots/…` link per cleanup.
+- **"Also …" dates in notes disappear** once the event they sit on has passed, so give the remaining dates their own entry.
 - **BiblioCommons result ids** are in `events.results` and the full records in `entities.events`.
 - **Not stops yet (ask the owner before adding):** Colma (SMC Bird Alliance walks at Cypress Lawn, 1370 El Camino Real); Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
