@@ -186,6 +186,7 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **Finding newly posted BiblioCommons events:** the first 8 hex digits of an event id are its creation time (Unix seconds), so sort by id to see what was added since the last refresh. A day with no events (holiday closures) returns no `entities`.
 - **Surfrider SMC signups:** the list is a Golden widget, https://widget.goldenvolunteer.com/#list/t_osswap7xNgAWlT4Wds10offmQ-0h&showAllTimeslots=true (Playwright), with a `volunteer.surfrider.org/timeslots/…` link per cleanup.
 - **"Also …" dates in notes disappear** once the event they sit on has passed, so give the remaining dates their own entry.
+- **Silicon Valley Bicycle Exchange signups moved off Eventbrite** (Dec 2026): its Eventbrite pages say registrations there won't be accepted. Trust the shop's Google Calendar feed, including `RECURRENCE-ID` entries, which mark a moved night (e.g. co-ed Jan 18 → Jan 25, 2027).
 - **BiblioCommons result ids** are in `events.results` and the full records in `entities.events`.
 - **Not stops yet (ask the owner before adding):** Colma (SMC Bird Alliance walks at Cypress Lawn, 1370 El Camino Real); Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
