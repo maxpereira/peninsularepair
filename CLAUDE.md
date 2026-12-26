@@ -187,6 +187,7 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **Surfrider SMC signups:** the list is a Golden widget, https://widget.goldenvolunteer.com/#list/t_osswap7xNgAWlT4Wds10offmQ-0h&showAllTimeslots=true (Playwright), with a `volunteer.surfrider.org/timeslots/…` link per cleanup.
 - **"Also …" dates in notes disappear** once the event they sit on has passed, so give the remaining dates their own entry.
 - **Silicon Valley Bicycle Exchange signups moved off Eventbrite** (Dec 2026): its Eventbrite pages say registrations there won't be accepted. Trust the shop's Google Calendar feed, including `RECURRENCE-ID` entries, which mark a moved night (e.g. co-ed Jan 18 → Jan 25, 2027).
+- **Paging tips (Dec 2026):** Menlo Park: click `a.page-link` with the exact page number, then wait for "Page N of" to appear (each click reloads the page). Elkus Ranch 2027 volunteer days are at ucanr.edu/node/170150 to 170153 (Feb 20, Mar 20, Apr 17, Jun 19; none in January).
 - **BiblioCommons result ids** are in `events.results` and the full records in `entities.events`.
 - **Not stops yet (ask the owner before adding):** Colma (SMC Bird Alliance walks at Cypress Lawn, 1370 El Camino Real); Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
