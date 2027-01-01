@@ -190,6 +190,9 @@ Current order: Daly City (both), Pacifica (coast), South San Francisco (bay), Bu
 - **Paging tips (Dec 2026):** Menlo Park: click `a.page-link` with the exact page number, then wait for "Page N of" to appear (each click reloads the page). Elkus Ranch 2027 volunteer days are at ucanr.edu/node/170150 to 170153 (Feb 20, Mar 20, Apr 17, Jun 19; none in January).
 - **BiblioCommons result ids** are in `events.results` and the full records in `entities.events`.
 - **Repair Café Silicon Valley dates:** the `/2026/` archive shows no dates for newer posts; open each post for its date (there is no `/2027/` archive yet). In scope so far: Jan 31, 2027 Mountain View Senior Center and Mar 14, 2027 Museum of American Heritage, Palo Alto, both 11am–3pm.
+- **Repair Café Silicon Valley posts API:** `https://repaircafesv.org/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title` lists new event posts (open each for its date); the homepage "Upcoming Events" block shows the next six.
+- **SVBE private shifts:** the feed's Sunday "Youth Repair Event (YMSL, NCL, and BTC volunteers only)", 1st-Saturday BYOB Day and 3rd-Saturday Quality Control Jam are for partner groups or existing volunteers; don't list them.
+- **SMC Sustainability:** the Fixit Clinics category page can say "no events" while the main /events/ list still shows a clinic, so check both.
 - **Not stops yet (ask the owner before adding):** Colma (SMC Bird Alliance walks at Cypress Lawn, 1370 El Camino Real); Belmont Library (Crochet Corner, Maker Hangout) and Atherton Library (sewing classes, Maker Exploration) run regular making and sewing programs.
 
 ## Placeholders and open items
